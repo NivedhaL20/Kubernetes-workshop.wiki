@@ -1,4 +1,4 @@
-# ## Kubernetes workshop
+## Kubernetes workshop
 
 * [Pre-Requisites-Setup]()
 * [Dockerize services Product and Orders]()
